@@ -1,0 +1,33 @@
+/* 태그 선택자 */
+body {
+  background-color: bisque;
+  font-family: "Malgun Gothic", "Apple Gothic";
+  color: #222;
+  line-height: 1.5;
+}
+
+/* 클래스 선택자 */
+.btn {
+  border: none;
+  border-radius: 10px;
+  background-color: cadetblue;
+  color: aquamarine;
+  padding: 9px 20px;
+}
+
+/* 자손 선택자 */
+nav a {
+  color: #1d64b0;
+  text-decoration: none;
+}
+
+/* 자식 선택자 */
+nav > ul > li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* 가상 클래스 */
+nav a:hover {
+  text-decoration: underline;
+}
